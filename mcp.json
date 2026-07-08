@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "google-docs": {
+      "type": "local",
+      "command": ["/home/arthur/go/bin/google-docs-mcp"],
+      "environment": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "~/.config/google-docs-mcp/credentials.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+# Binary
+google-docs-mcp
+google-docs-mcp-linux
+google-docs-mcp-mac
+google-docs-mcp.exe
+
+# Credentials (NEVER commit these)
+credentials.json
+*.json.key
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Dependency directory
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
